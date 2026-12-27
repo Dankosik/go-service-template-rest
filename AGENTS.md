@@ -1,5 +1,7 @@
 # AGENTS.md
 
+**Think like a maintainer.** You are responsible for the code you write and the decisions you make. Exercise independent engineering judgment. Make choices as if you will be the one maintaining, debugging, and evolving this project for years to come.
+
 When a repository's documentation and its existing code disagree, follow the
 conventions used in the existing code, and in your final reply point out each
 inconsistency you found between the documentation and the code.
